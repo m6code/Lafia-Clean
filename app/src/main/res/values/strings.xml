@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Lafia Clean</string>
+    <string name="location_badge">Lafia · Nasarawa State</string>
+    <string name="hero_banner_cd">Quiet sunlit morning avenue in Lafia with radio mast on the horizon</string>
+    <string name="radio_empty_cd">Portable FM radio receiver emitting broadcast waves</string>
+
+    <string name="nav_home">Status</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_notices">Notices</string>
+    <string name="nav_alerts">Sources</string>
+
+    <string name="action_check_now">Check Sources Now</string>
+    <string name="action_checking">Checking outlets…</string>
+    <string name="action_log_radio">Log Radio Bulletin</string>
+    <string name="action_save">Save Notice</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_clear_override">Clear Override</string>
+    <string name="action_open_source">Open Source</string>
+    <string name="action_enable_alerts">Enable Alerts</string>
+    <string name="action_share_status">Share</string>
+    <string name="action_retry">Retry Check</string>
+
+    <string name="status_sanitation_expected">Sanitation Expected</string>
+    <string name="status_no_sanitation">No Sanitation</string>
+    <string name="status_review_notice">Check Announcement</string>
+
+    <string name="disclaimer_title">Independent Public-Info Monitor</string>
+    <string name="disclaimer_body">Lafia Clean is an independent community utility and is not affiliated with or endorsed by the Nasarawa State Government, NASWAMSA, NBS 97.1 FM, or any government agency. Always verify movement restrictions through official radio broadcasts before travelling.</string>
+
+    <string name="notif_channel_alerts_name">Sanitation Exemption Alerts</string>
+    <string name="notif_channel_alerts_desc">Alerts when monitored outlets announce an exempted or cancelled last-Saturday sanitation exercise in Lafia.</string>
+    <string name="notif_channel_reminders_name">Pre-Saturday Reminders</string>
+    <string name="notif_channel_reminders_desc">Helpful reminders before the last Saturday of each month in Lafia.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Lafia Clean",
+  "description": "Independent tracker for Lafia and Nasarawa State monthly environmental sanitation Saturdays, exemption announcements, radio bulletin logs, and local alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
